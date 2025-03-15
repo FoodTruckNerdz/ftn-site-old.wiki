@@ -1,4 +1,4 @@
-Ideas for Populating Food Truck Profiles from external sources
+Methods for populating Food Truck Profiles from external sources
 
 ## Using data from competitors - illegal
 When Food trucks register they usually have to supply their own photo, but for those that already have an account on [StreetFoodFinder](https://streetfoodfinder.com/c/tn/memphis), we could scrape the profile pic and food categories, right?
